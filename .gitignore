@@ -1,0 +1,26 @@
+# Build & packaging artifacts
+build/
+dist/
+dist_installer/
+.pyarmor/
+obf_staging/
+pyarmor_runtime_*/
+
+# Local dev source backup (unobfuscated code)
+_dev_source/
+_legacy_unprotected_backup/
+
+# Python cache & venv
+__pycache__/
+*.pyc
+.venv-build/
+.venv313/
+
+# Secrets, certificates & logs
+.env.codesign
+certs/
+*.pfx
+*.key
+*.pem
+out.log
+*.log
